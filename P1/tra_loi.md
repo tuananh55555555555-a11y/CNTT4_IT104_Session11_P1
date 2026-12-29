@@ -54,7 +54,3 @@ Có thể giới hạn chiều rộng tối đa ở kích thước gốc:
 ```
 
 Như vậy ảnh vẫn co theo màn hình nhỏ nhưng không bị phóng rộng quá 400 px trên màn hình lớn.
-
-## 4. Ghi chú kiểm tra
-
-Các giá trị ở cột “Đo được” trong bảng là kích thước tính từ thuộc tính ảnh, quy tắc CSS và chiều rộng vùng nội dung. Khi nộp bài, cần mở trang B trong Chrome DevTools ở chế độ thiết bị, chọn từng ảnh trong Elements và đối chiếu mục kích thước hiển thị (Rendered size). Nếu số đo thực tế khác, thay số đo trong bảng và cập nhật cột “Đúng/Sai” theo kết quả kiểm tra.
