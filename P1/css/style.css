@@ -1,0 +1,54 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0 1rem;
+  font-family: 'Noto Sans', Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #2b2620;
+  background-color: #f7f3ec;
+}
+
+.site-name {
+  margin: 1rem 0 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #5b4636;
+}
+
+h2 {
+  font-size: 1.125rem;
+  color: #5b4636;
+}
+
+.case {
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #d6cbb8;
+}
+
+.case-b img {
+  max-width: 100%;
+}
+
+.case-c img {
+  max-width: 100%;
+  height: auto;
+}
+
+.case-d img {
+  width: 50%;
+  height: auto;
+}
+
+.case-e img {
+  width: 20rem;
+  height: auto;
+}
+
+.case-f img {
+  max-width: 100%;
+  height: auto;
+}
